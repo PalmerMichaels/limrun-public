@@ -1,0 +1,22 @@
+{
+  "name": "limrun-public-clean-room-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Clean-room TypeScript CLI demo for a mocked cloud-agent extension workspace.",
+  "type": "module",
+  "bin": {
+    "agent-extension-workspace": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/index.js demo",
+    "start": "node dist/index.js",
+    "test": "npm run build && node test/validation.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
